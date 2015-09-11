@@ -1,4 +1,3 @@
-# Architecture
 This document describes the architecture of the "GPU-EPS Hav" code base. All changes to this document must be discussed with all involved parties.
 
 ## Main Layout
