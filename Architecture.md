@@ -6,7 +6,7 @@ coming soon :-)
 ## VC policy
 Using two branches, "main" and "development", with the option of adding feature branches as we see fit.
 
-The main-branch shall always compile and run, and merging to this branch should be discussed with at least one other team member.
+The main-branch shall always compile and run, and merging to this branch should be discussed with at least one other project team member.
 
 The development-branch shall always compile. This is where the main development contributions are committed on a regular basis.
 
