@@ -1,7 +1,7 @@
 This document describes the architecture of the "GPU-EPS Hav" code base. All changes to this document must be discussed with all involved parties.
 
 ## Main Layout
-coming soon :-)
+![alt text](https://github.com/setmar/gpu-eps-hav/raw/master/doc/architecture.jpg "Code architecture")
 
 ## VC policy
 Using two branches, "main" and "development", with the option of adding feature branches as we see fit.
