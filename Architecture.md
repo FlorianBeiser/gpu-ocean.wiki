@@ -20,7 +20,7 @@ Languages:
 
 Libraries/APIs:
 * Boost
-* NetCDF (file format of choice)
+* NetCDF (file format of choice) / Fimex
 * OpenCL
 * OpenGL (for visualization)
 * FreeGLUT (OpenGL window manager of choice)
