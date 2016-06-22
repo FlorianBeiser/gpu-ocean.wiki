@@ -1,1 +1,1 @@
-Welcome to the gpu-eps-hav wiki!
+Welcome to the gpu-ocean wiki!
