@@ -5,32 +5,34 @@ This is the suggested work-flow, using private forks, short-lived branches, and 
 
 2. Clone your own repository to your computer using the following git command
 
-    git clone git@github.com:<YOUR-GITHUB-USER>/gpu-ocean.git
+    ```git clone git@github.com:<YOUR-GITHUB-USER>/gpu-ocean.git```
 
 3. Add the upstream (READ ONLY!) to your remotes using
 
-    git remote add upstream git@github.com:metno/gpu-ocean.git
+    ```git remote add upstream git@github.com:metno/gpu-ocean.git```
 
 ## Workflow: 
 1. Make sure you are on master
 
-    git checkout master
+    ```git checkout master```
 
 2. Make sure you are up-to-date with upstream/master
 
-    git pull upstream master
+    ```git pull upstream master```
 
 3. Create your new branch and check it out Try to only do one thing per branch (i.e., refactor, optimize, new development, etc. This should actually be per branch)
 
-    git checkout -b <new_development_description>
+    ```git checkout -b <new_development_description>```
 
 4. Do your changes. Commit often, and use descriptive commit messages. Try to only do one thing per commit (i.e., refactor, optimize, new development, etc. This should actually be per branch)
 
+```
     git add ...
     git commit -m "Description here"
+```
 
 5. Push your branch with changes to your origin (NOT TO UPSTREAM!)
 
-    git push origin <new_develpment_description>
+    ```git push origin <new_develpment_description>```
 
 6. Create a pull request on Github. Feel free to use phrases like "@<username>: could you look at this?", which for most people ends up with an email to their inbox.
