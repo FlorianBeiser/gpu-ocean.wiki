@@ -1,7 +1,7 @@
 This is the suggested work-flow, using private forks, short-lived branches, and pull requests.
 
 ## Setup: 
-1. Start by forking the main repository to your own github user. This creates a copy of the whole repository, and will be your personal repository that you push to. Important: never push to the metno/gpu-ocean repository.
+1. Start by forking the main repository to your own github user (button to the top right on github.com). This creates a copy of the whole repository, and will be your personal repository that you push to. Important: never push to the metno/gpu-ocean repository.
 
 2. Clone your own repository to your computer using the following git command
 
@@ -9,7 +9,10 @@ This is the suggested work-flow, using private forks, short-lived branches, and 
 
 3. Add the upstream (READ ONLY!) to your remotes using
 
-    ```git remote add upstream git@github.com:metno/gpu-ocean.git```
+    ```
+    git remote add upstream git@github.com:metno/gpu-ocean.git
+    git remote set-url --push upstream no-pushing-allowed
+    ```
 
 ## Workflow: 
 1. Make sure you are on master
