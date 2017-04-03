@@ -39,3 +39,11 @@ This is the suggested work-flow, using private forks, short-lived branches, and 
     ```git push origin <new_develpment_description>```
 
 6. Create a pull request on Github.com with a descriptive message of what the pull request is for. Feel free to use phrases like ```@<username>: could you look at this?```, which for most people ends up with an email to their inbox.
+
+7. Optional: To delete the feature/development-branch (AFTER PULL REQUEST HAS BEEN ACCEPTED!) use
+
+    ```git push origin --delete <new_develpment_description>```
+
+To delete only the local branch use
+
+    ```git branch -d <new_develpment_description>```
