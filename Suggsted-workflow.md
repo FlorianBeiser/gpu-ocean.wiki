@@ -46,4 +46,6 @@ This is the suggested work-flow, using private forks, short-lived branches, and 
 
 To delete only the local branch use
 
-    ```git branch -d <new_develpment_description>```
+```
+    git branch -d <new_develpment_description>
+```
