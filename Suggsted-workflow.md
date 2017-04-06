@@ -49,3 +49,6 @@ To delete only the local branch use
 ```
     git branch -d <new_develpment_description>
 ```
+
+## Large Files:
+See https://help.github.com/articles/installing-git-large-file-storage/
