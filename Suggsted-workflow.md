@@ -50,5 +50,12 @@ To delete only the local branch use
     git branch -d <new_develpment_description>
 ```
 
+## How to avoid notebook output in git commits
+Our notebooks are easily filled with large plots and animations of simulation results, and therefore become large. Additionally, it is hard (if not impossible) to investigate `git diff`, as the changed code is hidden among slightly changed figures and execution counters.
+
+This guide explains how to configure git to ignore all notebook output and execution counters when working with git. The result is a filter and will only affect the version that is uploaded to github, and not your local version.
+
+https://gist.github.com/pbugnion/ea2797393033b54674af
+
 ## Large Files:
 See https://help.github.com/articles/installing-git-large-file-storage/
