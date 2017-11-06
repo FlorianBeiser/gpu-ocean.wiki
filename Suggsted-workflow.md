@@ -50,6 +50,10 @@ To delete only the local branch use
     git branch -d <new_develpment_description>
 ```
 
+## On editing Pull Requests (from others)
+https://help.github.com/articles/allowing-changes-to-a-pull-request-branch-created-from-a-fork/
+https://coderwall.com/p/ffacww/editing-incoming-pull-requests
+
 ## How to avoid notebook output in git commits
 Our notebooks are easily filled with large plots and animations of simulation results, and therefore become large. Additionally, it is hard (if not impossible) to investigate `git diff`, as the changed code is hidden among slightly changed figures and execution counters.
 
