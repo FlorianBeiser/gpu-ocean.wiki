@@ -8,4 +8,6 @@ Ideas below:
 * Read drifter observations from file (use Ann Kristin's code).
 * Fix (Travis) CI, or at least make a plan.
 * Testing CUDA, how to make it happen. (Local CI slave/instance?)
+* Kjøre med ekte data fra NETCDF (batymetri)
+* Kjøre med wind frocing fra Netcdf
 * This list is probably too long, so we should start the hackathon with prioritizing and culling tasks.
