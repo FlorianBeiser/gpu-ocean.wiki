@@ -11,3 +11,4 @@ Ideas below:
 * Kjøre med ekte data fra NETCDF (batymetri)
 * Kjøre med wind frocing fra Netcdf
 * This list is probably too long, so we should start the hackathon with prioritizing and culling tasks.
+* test/integration with opendrift
