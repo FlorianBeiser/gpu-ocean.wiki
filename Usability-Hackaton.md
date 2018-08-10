@@ -5,5 +5,6 @@ Ideas below:
 * Separate codebase into C++/CL-code (archive) and the Python/CUDA (continued development). Python/CUDA will continue to live in the 'gpu_ocean' repository.
 * Add jupyter notebook with a set of few (small) examples of how to set up the simulator + write at least some documentation
 * Add possibility to use real-world data (i.e. bathymetry etc, and wind forcing?) from netcdf files
+* Read observations from file (use Ann Kristin's code).
 * Fix (Travis) CI, or at least make a plan
 * Testing CUDA, how to make it happen. (Local CI slave/instance?)
