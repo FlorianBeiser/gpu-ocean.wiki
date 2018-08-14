@@ -2,14 +2,14 @@ The code is a mess, its really hard to get started! Lets fix this :+1:
 
 # Important tasks (with lead)
 * Delete unused / broken jupyter notebooks. (Lead Håvard)
-** Move notes etc. into a subdirectory called "prototyping" so that only documented and easily understandable notebooks are in the root level
+* * Move notes etc. into a subdirectory called "prototyping" so that only documented and easily understandable notebooks are in the root level
 * Delete C++-code (Lead Martin)
-** Delete all of the C++-code. We will not use it. If we need it, it will still be in the history / tag related to the paper. 
+* * Delete all of the C++-code. We will not use it. If we need it, it will still be in the history / tag related to the paper. 
 * Remove wind stress (Lead André)
-** The wind stress implementation is a mess - lets stick with NetCDF / numpy arrays as input, and use linear interpolation in space and time. 
-** This requires implementing interpolation, etc.
+* * The wind stress implementation is a mess - lets stick with NetCDF / numpy arrays as input, and use linear interpolation in space and time. 
+* * This requires implementing interpolation, etc.
 * Backport experiences from SWSimulators here. (Lead André)
-** Ie., cudacontext, ipythonmagic, etc. 
+* * Ie., cudacontext, ipythonmagic, etc. 
 * Implement / check bathymetry (Lead Håvard)
 * Address the CI-issue (Lead Martin)
 
