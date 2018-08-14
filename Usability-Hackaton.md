@@ -25,14 +25,14 @@ The work consists of essentially two tasks:
 ## Schedule and aim
 
 ### Day 1: 
-9:00 - 12:00: Code cleanup (all)
-12:00 - 13:00: Lunch (all)
-13:00 - 16:00: Enable realistic data (all)
+* 9:00 - 12:00: Code cleanup (all)
+* 12:00 - 13:00: Lunch (all)
+* 13:00 - 16:00: Enable realistic data (all)
 
 ### Day 2: 
-9:00 - 12:00: Enable realistic data (all)
-12:00 - 13:00: Lunch (all)
-13:00 - 16:00: Enable realistic data (all)
+* 9:00 - 12:00: Enable realistic data (all)
+* 12:00 - 13:00: Lunch (all)
+* 13:00 - 16:00: Enable realistic data (all)
 
 
 
