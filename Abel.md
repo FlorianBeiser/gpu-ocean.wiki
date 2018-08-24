@@ -1,8 +1,9 @@
 ## First time setup
 ```
-# For first time installation use the following command to ensure enough memory for compilation:
+# Use the following command to ensure enough memory for compilation:
 # (The time is subtracted from out quota, so please logout when setup is done.)
-qlogin --account=nn9550k --time=00:01:00 --nodes=1 --mem-per-cpu=8G --partition=accel --gres=gpu:1
+qlogin --account=nn9550k --time=00:01:00 --nodes=1 --mem-per-cpu=8G \
+--partition=accel --gres=gpu:1
 
 module purge
 #module load python2/2.7.10.gnu # For Python 2, use `pip2` below
@@ -29,4 +30,5 @@ pip3 install --user netcdf4
 ## References
 * Top-level information page for Abel computing cluster: https://www.uio.no/english/services/it/research/hpc/abel/
 * Information about CUDA and GPUs on Abel: https://www.uio.no/english/services/it/research/hpc/abel/help/software/gpu-nvidia-cuda.html
+* Information about Python 3 on Abel: https://www.uio.no/english/services/it/research/hpc/abel/help/software/Python%203.html
 * Information about Python 2 on Abel: https://www.uio.no/english/services/it/research/hpc/abel/help/software/Python%202.html
