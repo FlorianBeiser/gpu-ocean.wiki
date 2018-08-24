@@ -22,6 +22,11 @@ pip3 install --upgrade --user mpi4py
 pip3 install --user netcdf4
 ```
 
+## Verification of installed packages and troubleshooting
+* pycuda (and CUDA) installation can be verified in an interactive python shell (see e.g. https://documen.tician.de/pycuda/ for "cut and paste" code example)
+* mpi4py installation can be verified with `mpiexec -n 1 python -m mpi4py.bench helloworld`
+* Make sure you are using the new (local) version of pip: `pip3 --version` and `which pip3`
+
 # Interactive shell setup (qlogin)
 ```
 # one hour, one GPU
@@ -36,10 +41,6 @@ module load cuda/9.1
 
 export PATH=$HOME/.local/bin:$PATH
 ```
-
-## Troubleshooting and verification of installed packages
-* pycuda (and CUDA) installation can be verified in an interactive python shell (see e.g. https://documen.tician.de/pycuda/ for "cut and paste" code example)
-* mpi4py installation can be verified with `mpiexec -n 1 python -m mpi4py.bench helloworld`
 
 # References
 * Top-level information page for Abel computing cluster: https://www.uio.no/english/services/it/research/hpc/abel/
