@@ -1,5 +1,6 @@
 # First time setup
 ```
+# Login to compute node with GPUs. This is necessary to compile pycuda.
 # Use the following command to ensure enough memory for compilation:
 # (The time is subtracted from our quota, so please logout when setup is done.)
 qlogin --account=nn9550k --time=00:20:00 --nodes=1 --mem-per-cpu=8G \
