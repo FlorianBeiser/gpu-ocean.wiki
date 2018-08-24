@@ -28,10 +28,11 @@ pip3 install --user netcdf4
 * pycuda (and CUDA) installation can be verified in an interactive python shell (see e.g. https://documen.tician.de/pycuda/ for "cut and paste" code example)
 * mpi4py installation can be verified with `mpiexec -n 1 python -m mpi4py.bench helloworld`
 * Make sure you are using the new (local) version of pip: `pip3 --version` and `which pip3`
+* Fast sanity check:
 ```
 wget https://raw.githubusercontent.com/inducer/pycuda/master/examples/hello_gpu.py
-python hello_gpu.py #Check pycuda
-mpiexec -n 1 python -m mpi4py.bench helloworld #Check MPI
+python hello_gpu.py # Check pycuda
+mpiexec -n 1 python -m mpi4py.bench helloworld # Check MPI
 mpiexec -n 1 python hello_gpu.py # Check pycuda in MPI
 ```
 
