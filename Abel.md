@@ -2,16 +2,15 @@
 ```
 # Use the following command to ensure enough memory for compilation:
 # (The time is subtracted from out quota, so please logout when setup is done.)
-qlogin --account=nn9550k --time=00:01:00 --nodes=1 --mem-per-cpu=8G \
+qlogin --account=nn9550k --time=00:20:00 --nodes=1 --mem-per-cpu=8G \
 --partition=accel --gres=gpu:1
 
 module purge
-#module load python2/2.7.10.gnu # For Python 2, use `pip2` below
+#module load python2/2.7.10.gnu # uncomment for Python 2, use `pip2` below
 module load Python/3.5.2-foss-2016b
 module load openmpi.gnu/1.10.6
 module load cuda/9.1
 
-# Install necessary packages using pip
 # Upgrade pip
 pip3 install --upgrade --user pip
 # Use the pip you had installed
@@ -21,6 +20,19 @@ export PATH=$HOME/.local/bin:$PATH
 pip3 install --user pycuda
 pip3 install --upgrade --user mpi4py
 pip3 install --user netcdf4
+```
+
+## Interactive shell (qlogin)
+```
+qlogin --account=nn9550k --time=01:00:00 --nodes=1 --partition=accel --gres=gpu:1 # one hour, one GPU!
+
+module purge
+#module load python2/2.7.10.gnu # # uncomment for Python 2
+module load Python/3.5.2-foss-2016b
+module load openmpi.gnu/1.10.6
+module load cuda/9.1
+
+export PATH=$HOME/.local/bin:$PATH
 ```
 
 ### Troubleshooting and verification of installed packages
