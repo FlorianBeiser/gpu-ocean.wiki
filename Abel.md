@@ -6,6 +6,7 @@
 qlogin --account=nn9550k --time=00:20:00 --nodes=1 --mem-per-cpu=8G \
 --partition=accel --gres=gpu:1
 
+# Load modules
 module purge
 #module load python2/2.7.10.gnu # uncomment for Python 2, use `pip2` below
 module load Python/3.5.2-foss-2016b
@@ -30,10 +31,12 @@ pip3 install --user netcdf4
 
 # Interactive shell setup (qlogin)
 ```
+# Login to compute node with GPUs.
 # one hour, one GPU
 # (The time is subtracted from our quota, so please logout when work is done.)
 qlogin --account=nn9550k --time=01:00:00 --nodes=1 --partition=accel --gres=gpu:1
 
+# Load modules
 module purge
 #module load python2/2.7.10.gnu # # uncomment for Python 2
 module load Python/3.5.2-foss-2016b
