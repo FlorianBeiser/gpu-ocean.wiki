@@ -1,4 +1,4 @@
-## First time setup
+# First time setup
 ```
 # Use the following command to ensure enough memory for compilation:
 # (The time is subtracted from our quota, so please logout when setup is done.)
@@ -22,7 +22,7 @@ pip3 install --upgrade --user mpi4py
 pip3 install --user netcdf4
 ```
 
-## Interactive shell setup (qlogin)
+# Interactive shell setup (qlogin)
 ```
 # one hour, one GPU
 # (The time is subtracted from our quota, so please logout when work is done.)
@@ -37,11 +37,11 @@ module load cuda/9.1
 export PATH=$HOME/.local/bin:$PATH
 ```
 
-### Troubleshooting and verification of installed packages
+## Troubleshooting and verification of installed packages
 * pycuda (and CUDA) installation can be verified in an interactive python shell (see e.g. https://documen.tician.de/pycuda/ for "cut and paste" code example)
 * mpi4py installation can be verified with `mpiexec -n 1 python -m mpi4py.bench helloworld`
 
-## References
+# References
 * Top-level information page for Abel computing cluster: https://www.uio.no/english/services/it/research/hpc/abel/
 * Information about CUDA and GPUs on Abel: https://www.uio.no/english/services/it/research/hpc/abel/help/software/gpu-nvidia-cuda.html
 * Information about Python 3 on Abel: https://www.uio.no/english/services/it/research/hpc/abel/help/software/Python%203.html
