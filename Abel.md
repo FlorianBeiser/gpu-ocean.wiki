@@ -1,7 +1,7 @@
 ## First time setup
 ```
 # Use the following command to ensure enough memory for compilation:
-# (The time is subtracted from out quota, so please logout when setup is done.)
+# (The time is subtracted from our quota, so please logout when setup is done.)
 qlogin --account=nn9550k --time=00:20:00 --nodes=1 --mem-per-cpu=8G \
 --partition=accel --gres=gpu:1
 
@@ -22,9 +22,11 @@ pip3 install --upgrade --user mpi4py
 pip3 install --user netcdf4
 ```
 
-## Interactive shell (qlogin)
+## Interactive shell setup (qlogin)
 ```
-qlogin --account=nn9550k --time=01:00:00 --nodes=1 --partition=accel --gres=gpu:1 # one hour, one GPU!
+# one hour, one GPU
+# (The time is subtracted from our quota, so please logout when work is done.)
+qlogin --account=nn9550k --time=01:00:00 --nodes=1 --partition=accel --gres=gpu:1
 
 module purge
 #module load python2/2.7.10.gnu # # uncomment for Python 2
@@ -36,7 +38,7 @@ export PATH=$HOME/.local/bin:$PATH
 ```
 
 ### Troubleshooting and verification of installed packages
-* pycuda (and CUDA) installation can be verified in an interactive python shell (see e.g. https://documen.tician.de/pycuda/ for code example)
+* pycuda (and CUDA) installation can be verified in an interactive python shell (see e.g. https://documen.tician.de/pycuda/ for "cut and paste" code example)
 * mpi4py installation can be verified with `mpiexec -n 1 python -m mpi4py.bench helloworld`
 
 ## References
