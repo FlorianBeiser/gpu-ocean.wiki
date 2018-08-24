@@ -1,5 +1,8 @@
 # First time setup
 ```
+# Login to login node
+ssh -XY abel.uio.no
+
 # Login to compute node with GPUs. This is necessary to compile pycuda.
 # Use the following command to ensure enough memory for compilation:
 # (The time is subtracted from our quota, so please logout when setup is done.)
