@@ -30,8 +30,9 @@ pip3 install --user netcdf4
 * Make sure you are using the new (local) version of pip: `pip3 --version` and `which pip3`
 ```
 wget https://raw.githubusercontent.com/inducer/pycuda/master/examples/hello_gpu.py
-python hello_gpu.py
-mpiexec -n 1 python -m mpi4py.bench hello_gpu.py
+python hello_gpu.py #Check pycuda
+mpiexec -n 1 python -m mpi4py.bench helloworld #Check MPI
+mpiexec -n 1 python hello_gpu.py # Check pycuda in MPI
 ```
 
 # Interactive shell setup (qlogin)
