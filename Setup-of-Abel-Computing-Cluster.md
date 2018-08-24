@@ -1,6 +1,6 @@
 # First time setup
 ```
-# Login to login node (you might have to use _username_@abel.uio.no)
+# Login to login node (you might have to use <username>@abel.uio.no)
 ssh -XY abel.uio.no
 
 # Login to compute node with GPUs. This is necessary to compile pycuda.
@@ -41,7 +41,7 @@ mpiexec -n 1 python hello_gpu.py # Check pycuda in MPI
 
 # Interactive shell setup (qlogin)
 ```
-# Login to login node (you might have to use _username_@abel.uio.no)
+# Login to login node (you might have to use <username>@abel.uio.no)
 ssh -XY abel.uio.no
 
 # Login to compute node with GPUs.
