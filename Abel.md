@@ -1,0 +1,32 @@
+## First time setup
+```
+# For first time installation use the following command to ensure enough memory for compilation:
+# (The time is subtracted from out quota, so please logout when setup is done.)
+qlogin --account=nn9550k --time=00:01:00 --nodes=1 --mem-per-cpu=8G --partition=accel --gres=gpu:1
+
+module purge
+#module load python2/2.7.10.gnu # For Python 2, use `pip2` below
+module load Python/3.5.2-foss-2016b
+module load openmpi.gnu/1.10.6
+module load cuda/9.1
+
+# Install necessary packages using pip
+# Upgrade pip
+pip3 install --upgrade --user pip
+# Use the pip you had installed
+export PATH=$HOME/.local/bin:$PATH
+
+# Install necessary Python packages
+pip3 install --user pycuda
+pip3 install --upgrade --user mpi4py
+pip3 install --user netcdf4
+```
+
+### Troubleshooting and verification of installed packages
+* pycuda (and CUDA) installation can be verified in an interactive python shell (see e.g. https://documen.tician.de/pycuda/ for code example)
+* mpi4py installation can be verified with `mpiexec -n 1 python -m mpi4py.bench helloworld`
+
+## References
+* Top-level information page for Abel computing cluster: https://www.uio.no/english/services/it/research/hpc/abel/
+* Information about CUDA and GPUs on Abel: https://www.uio.no/english/services/it/research/hpc/abel/help/software/gpu-nvidia-cuda.html
+* Information about Python 2 on Abel: https://www.uio.no/english/services/it/research/hpc/abel/help/software/Python%202.html
