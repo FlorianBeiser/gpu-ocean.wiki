@@ -39,6 +39,15 @@ mpiexec -n 1 python -m mpi4py.bench helloworld # Check MPI
 mpiexec -n 1 python hello_gpu.py # Check pycuda in MPI
 ```
 
+# Running batch jobs
+```
+# Login to login node (you might have to use <username>@abel.uio.no)
+ssh -XY abel.uio.no
+
+# Start batch job
+sbatch <job-script.job>
+```
+
 # Interactive shell setup (qlogin)
 ```
 # Login to login node (you might have to use <username>@abel.uio.no)
