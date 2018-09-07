@@ -49,8 +49,8 @@ sbatch <job script>
 
 # Other useful commands:
 squeue -A nn9550k         # view all queued jobs in project
-cost -u                             # how much have I used of the quota
-cost                                 # prints project quota
+cost -u                   # how much have I used of the quota
+cost                      # prints project quota
 ```
 
 # Interactive shell setup (qlogin)
