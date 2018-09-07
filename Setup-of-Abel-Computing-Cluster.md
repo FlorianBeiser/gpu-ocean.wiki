@@ -44,8 +44,13 @@ mpiexec -n 1 python hello_gpu.py # Check pycuda in MPI
 # Login to login node (you might have to use <username>@abel.uio.no)
 ssh -XY abel.uio.no
 
-# Start batch job
-sbatch <job-script.job>
+# Launch jobs from the login nodes using the SLURM queue system:
+sbatch <job script>
+
+# Other useful commands:
+squeue -A nn9550k         # view all queued jobs in project
+cost -u                             # how much have I used of the quota
+cost                                 # prints project quota
 ```
 
 # Interactive shell setup (qlogin)
