@@ -66,7 +66,7 @@ qlogin --account=nn9550k --time=01:00:00 --nodes=1 --partition=accel --gres=gpu:
 
 # Load modules
 module purge
-#module load python2/2.7.10.gnu # # uncomment for Python 2
+#module load python2/2.7.10.gnu # uncomment for Python 2
 module load Python/3.5.2-foss-2016b
 module load openmpi.gnu/1.10.6
 module load cuda/9.1
@@ -77,7 +77,10 @@ export PATH=$HOME/.local/bin:$PATH
 # OpenCL installation
 Installation of pyopencl: Follow "Interactive shell setup (qlogin)" then do:
 ```
-pip3 install --user pip==9.0.3
+pip3 install --user pip==9.0.3 # downgrade pip to install pybind
+pip3 install --user pybind
+pip3 install --user --upgrade pip # upgrade pip again
+pip3 install --user pyopencl
 ```
 
 # References
