@@ -74,6 +74,12 @@ module load cuda/9.1
 export PATH=$HOME/.local/bin:$PATH
 ```
 
+# OpenCL installation
+Installation of pyopencl: Follow "Interactive shell setup (qlogin)" then do:
+```
+pip3 install --user pip==9.0.3
+```
+
 # References
 * Top-level information page for Abel computing cluster: https://www.uio.no/english/services/it/research/hpc/abel/
 * More information about the queue system SLURM: https://www.uio.no/english/services/it/research/hpc/abel/help/user-guide/queue-system.html
