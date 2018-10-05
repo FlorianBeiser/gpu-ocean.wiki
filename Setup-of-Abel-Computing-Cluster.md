@@ -78,8 +78,10 @@ export PATH=$HOME/.local/bin:$PATH
 Installation of pyopencl: Follow "Interactive shell setup (qlogin)" then do:
 ```
 pip3 install --user pip==9.0.3 # downgrade pip to install pybind
-pip3 install --user pybind
-pip3 install --user --upgrade pip # upgrade pip again
+# If pybind is required, uncomment lines below
+#pip3 install --user pybind
+#pip3 install --user --upgrade pip # upgrade pip again
+#pip3 install --user pybind11
 pip3 install --user pyopencl
 ```
 
