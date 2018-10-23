@@ -13,5 +13,5 @@ Features/tasks that would be nice to have implemented/done:
 * Fimex – generate high-resolution c-grid from Nordic 4 km
 
 Data sources:
-* /lustre/storeA/project/fou/hi/stormsurge_eps/to_martin_and_kai_GPU
+* /lustre/storeA/project/fou/hi/stormsurge_eps/to_martin_and_kai_GPU (forcing, bathymetry and results)
 
