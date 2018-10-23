@@ -1,4 +1,4 @@
-## Barents Sea Test Case
+# Barents Sea Test Case
 We will focus on the Barents sea as the first real-world case. The North-Atlantic is another possible real-world case with many drifters available.
 
 Features/tasks that must be implemented/done:
@@ -16,7 +16,7 @@ Features/tasks that would be nice to have implemented/done:
 Data sources:
 * /lustre/storeA/project/fou/hi/stormsurge_eps/to_martin_and_kai_GPU (forcing, bathymetry and results)
 
-## Other
+# Other
  * Fix (Travis) CI, or at least make a plan
  * Testing CUDA, how to make it happen. (Local CI slave/instance?)
  * Integration with OpenDrift (1st approach: OpenDrift-readable netCDF-files)
