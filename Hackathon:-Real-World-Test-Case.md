@@ -17,6 +17,5 @@ Data sources:
 * /lustre/storeA/project/fou/hi/stormsurge_eps/to_martin_and_kai_GPU (forcing, bathymetry and results)
 
 # Other
- * Fix (Travis) CI, or at least make a plan
  * Testing CUDA, how to make it happen. (Local CI slave/instance?)
  * Integration with OpenDrift (1st approach: OpenDrift-readable netCDF-files)
