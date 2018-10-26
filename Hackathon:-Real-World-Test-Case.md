@@ -13,8 +13,13 @@ Features/tasks that would be nice to have implemented/done:
 * Land mask
 * Fimex – generate high-resolution c-grid from Nordic 4 km
 
-Data sources:
+Example data sources:
 * /lustre/storeA/project/fou/hi/stormsurge_eps/to_martin_and_kai_GPU (forcing, bathymetry and results)
+
+Operational data sources:
+* /lustre/storeB/project/metproduction/products/Nordic_4km_stormsurge2D (forcing, bathymetry and results – deterministic)
+* /lustre/storeB/project/metproduction/products/Nordic_4km_stormsurge2D_eps (forcing, bathymetry and results – EPS)
+* /lustre/storeB/project/metproduction/products/ecmwf/nc/ec_atmo_0_1deg_YYYYMMDDTHHmmssZ_1h.nc (original forcing)
 
 # Other
  * Testing CUDA, how to make it happen. (Local CI slave/instance?)
