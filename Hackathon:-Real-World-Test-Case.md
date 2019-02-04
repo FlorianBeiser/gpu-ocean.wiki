@@ -1,9 +1,17 @@
+# Specific tasks
+The following list should contain specific isolated tasks that can be targeted during the hackaton:
+* Apply land mask, which should act as a wall boundary condition.
+* Define external boundary conditions that vary with time. 
+  * Task one: Start with a lake at rest in a domain with only open boundaries and f = 0. Introduce an external solution on the western boundary which generates a single wave that enters the domain and see if we can get this wave to travel across the domain and disappear on the eastern boundary.
+  * Task two: Read external boundary from netCDF.
+
+
 # Barents Sea Test Case
 We will focus on the Barents sea as the first real-world case. The North-Atlantic is another possible real-world case with many drifters available.
 
 Features/tasks that must be implemented/done:
 * Grid parameters (Use Nordic 4 km grid?)
-* Wind drag and bathymetry (finish work from previous hackathon)
+* Wind drag and bathymetry (finish work from previous hackathon, should be done before we meet at a new hackaton) 
 * Importing drifter data (look to Ann Kristin's code: https://github.com/annks/FinnmarkEXP)
 * External boundary conditions (model nesting)
 * Find area
