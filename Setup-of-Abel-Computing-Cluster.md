@@ -49,6 +49,7 @@ sbatch <job script>
 
 # Other useful commands:
 squeue -A nn9550k                   # view all queued jobs in project
+watch squeue -A nn9550k             # same as above, but with automatic update every 10 sec
 scancel <job id returned by sbatch> # cancel job
 cost -u                             # how much have I used of the quota
 cost                                # prints project quota
