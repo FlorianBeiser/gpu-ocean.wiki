@@ -54,7 +54,7 @@ cost -u                             # how much have I used of the quota
 cost                                # prints project quota
 ```
 
-# Interactive shell setup (qlogin)
+# Interactive shell setup (srun)
 ```
 # Login to login node (you might have to use <username>@saga.sigma2.no)
 ssh saga.sigma2.no
