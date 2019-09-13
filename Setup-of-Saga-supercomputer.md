@@ -11,10 +11,9 @@ qlogin --account=nn9550k --time=00:20:00 --nodes=1 --mem-per-cpu=4G \
 
 # Load modules
 module purge
-#module load python2/2.7.10.gnu # uncomment for Python 2, use `pip2` below
-module load Python/3.5.2-foss-2016b
+module load Python/3.6.6-fosscuda-2018b
+
 module load openmpi.gnu/1.10.6
-module load cuda/9.1
 
 # Upgrade pip
 pip3 install --upgrade --user pip
