@@ -12,7 +12,7 @@ srun --account=nn9550k --time=00:30:00 --mem=4G --partition=accel --gres=gpu:1 \
 --pty bash -i
 
 # Load modules
-module purge
+module restore system
 module load Python/3.6.6-fosscuda-2018b
 
 # Upgrade pip
@@ -67,7 +67,7 @@ srun --account=nn9550k --time=01:00:00 --mem=4G --partition=accel --gres=gpu:1 \
 --pty bash -i
 
 # Load modules
-module purge
+module restore system
 module load Python/3.6.6-fosscuda-2018b
 
 export PATH=$HOME/.local/bin:$PATH
