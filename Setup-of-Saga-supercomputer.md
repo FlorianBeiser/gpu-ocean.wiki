@@ -62,7 +62,8 @@ ssh saga.sigma2.no
 # Login to compute node with GPUs.
 # one hour, one GPU
 # (The time is subtracted from our quota, so please logout when work is done.)
-srun --account=nn9550k --time=01:00:00 --mem=4G --partition=accel --gres=gpu:1 --pty bash -i
+srun --account=nn9550k --time=01:00:00 --mem=4G --partition=accel --gres=gpu:1 \
+--pty bash -i
 
 # Load modules
 module purge
