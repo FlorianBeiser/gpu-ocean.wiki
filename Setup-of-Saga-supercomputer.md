@@ -8,8 +8,7 @@ ssh saga.sigma2.no
 # Login to compute node with GPUs. This is necessary to compile pycuda.
 # Use the following command to ensure enough memory for compilation:
 # (The time is subtracted from our quota, so please logout when setup is done.)
-qlogin --account=nn9550k --time=00:20:00 --nodes=1 --mem-per-cpu=4G \
---partition=accel --gres=gpu:1
+srun --account=nn9550k --time=00:30:00 --mem=4G --partition=accel --gres=gpu:1 --pty bash -i
 
 # Load modules
 module purge
@@ -62,7 +61,7 @@ ssh saga.sigma2.no
 # Login to compute node with GPUs.
 # one hour, one GPU
 # (The time is subtracted from our quota, so please logout when work is done.)
-qlogin --account=nn9550k --time=01:00:00 --nodes=1 --partition=accel --gres=gpu:1
+srun --account=nn9550k --time=01:00:00 --mem=4G --partition=accel --gres=gpu:1 --pty bash -i
 
 # Load modules
 module purge
@@ -72,7 +71,7 @@ export PATH=$HOME/.local/bin:$PATH
 ```
 
 # OpenCL installation (NOT TESTED ON SAGA!)
-Installation of pyopencl: Follow "Interactive shell setup (qlogin)" then do:
+Installation of pyopencl: Follow "Interactive shell setup (srun)" then do:
 ```
 # If pybind is required, uncomment lines below
 #pip3 install --user pip==9.0.3 # downgrade pip to install pybind
