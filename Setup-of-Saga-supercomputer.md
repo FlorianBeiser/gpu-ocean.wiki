@@ -1,6 +1,6 @@
 # First time setup
 ```
-Reset password for Saga on https://www.metacenter.no/user/reset
+# Reset password for Saga on https://www.metacenter.no/user/reset
 
 # Login to login node (you might have to use <username>@saga.sigma2.no)
 ssh saga.sigma2.no
@@ -40,8 +40,8 @@ mpiexec -n 1 python hello_gpu.py # Check pycuda in MPI
 
 # Running batch jobs
 ```
-# Login to login node (you might have to use <username>@abel.uio.no)
-ssh -XY abel.uio.no
+# Login to login node (you might have to use <username>@saga.sigma2.no)
+ssh saga.sigma2.no
 
 # Launch jobs from the login nodes using the SLURM queue system:
 sbatch <job script>
@@ -56,8 +56,8 @@ cost                                # prints project quota
 
 # Interactive shell setup (qlogin)
 ```
-# Login to login node (you might have to use <username>@abel.uio.no)
-ssh -XY abel.uio.no
+# Login to login node (you might have to use <username>@saga.sigma2.no)
+ssh saga.sigma2.no
 
 # Login to compute node with GPUs.
 # one hour, one GPU
@@ -66,15 +66,12 @@ qlogin --account=nn9550k --time=01:00:00 --nodes=1 --partition=accel --gres=gpu:
 
 # Load modules
 module purge
-#module load python2/2.7.10.gnu # uncomment for Python 2
-module load Python/3.5.2-foss-2016b
-module load openmpi.gnu/1.10.6
-module load cuda/9.1
+module load Python/3.6.6-fosscuda-2018b
 
 export PATH=$HOME/.local/bin:$PATH
 ```
 
-# OpenCL installation
+# OpenCL installation (NOT TESTED ON SAGA!)
 Installation of pyopencl: Follow "Interactive shell setup (qlogin)" then do:
 ```
 # If pybind is required, uncomment lines below
