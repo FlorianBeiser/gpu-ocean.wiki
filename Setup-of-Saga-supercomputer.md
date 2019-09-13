@@ -24,6 +24,7 @@ export PATH=$HOME/.local/bin:$PATH
 pip3 install --user pycuda
 pip3 install --upgrade --user mpi4py
 pip3 install --user netcdf4
+pip3 install --user matplotlib
 ```
 
 ## Verification of installed packages and troubleshooting
