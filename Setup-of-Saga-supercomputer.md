@@ -8,7 +8,8 @@ ssh saga.sigma2.no
 # Login to compute node with GPUs. This is necessary to compile pycuda.
 # Use the following command to ensure enough memory for compilation:
 # (The time is subtracted from our quota, so please logout when setup is done.)
-srun --account=nn9550k --time=00:30:00 --mem=4G --partition=accel --gres=gpu:1 --pty bash -i
+srun --account=nn9550k --time=00:30:00 --mem=4G --partition=accel --gres=gpu:1 \
+--pty bash -i
 
 # Load modules
 module purge
