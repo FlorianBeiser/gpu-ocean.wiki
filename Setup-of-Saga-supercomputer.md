@@ -83,8 +83,6 @@ pip3 install --user pyopencl
 ```
 
 # References
-* Top-level information page for Abel computing cluster: https://www.uio.no/english/services/it/research/hpc/abel/
-* More information about the queue system SLURM: https://www.uio.no/english/services/it/research/hpc/abel/help/user-guide/queue-system.html
-* Information about CUDA and GPUs on Abel: https://www.uio.no/english/services/it/research/hpc/abel/help/software/gpu-nvidia-cuda.html
-* Information about Python 3 on Abel: https://www.uio.no/english/services/it/research/hpc/abel/help/software/Python%203.html
-* Information about Python 2 on Abel: https://www.uio.no/english/services/it/research/hpc/abel/help/software/Python%202.html
+* General information about the machine is available on: https://www.sigma2.no/content/new-supercomputer-named-saga
+* User documentation is found on: https://documentation.sigma2.no/quick/saga.html
+* Guide for migration to Saga: https://documentation.sigma2.no/faq/migration2saga.html
