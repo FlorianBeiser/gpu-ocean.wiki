@@ -1,7 +1,9 @@
 # First time setup
 ```
-# Login to login node (you might have to use <username>@abel.uio.no)
-ssh -XY abel.uio.no
+Reset password for Saga on https://www.metacenter.no/user/reset
+
+# Login to login node (you might have to use <username>@saga.sigma2.no)
+ssh saga.sigma2.no
 
 # Login to compute node with GPUs. This is necessary to compile pycuda.
 # Use the following command to ensure enough memory for compilation:
@@ -12,8 +14,6 @@ qlogin --account=nn9550k --time=00:20:00 --nodes=1 --mem-per-cpu=4G \
 # Load modules
 module purge
 module load Python/3.6.6-fosscuda-2018b
-
-module load openmpi.gnu/1.10.6
 
 # Upgrade pip
 pip3 install --upgrade --user pip
