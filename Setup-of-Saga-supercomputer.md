@@ -25,6 +25,7 @@ pip3 install --user pycuda
 pip3 install --upgrade --user mpi4py
 pip3 install --user netcdf4
 pip3 install --user matplotlib
+pip3 install --user pandas
 ```
 
 ## Verification of installed packages and troubleshooting
