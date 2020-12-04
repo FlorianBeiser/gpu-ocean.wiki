@@ -64,3 +64,14 @@ Alternatively, there is a script available in the repository which sets a filter
 
 ## Large Files:
 See https://help.github.com/articles/installing-git-large-file-storage/
+
+
+## Design Patterns
+
+The following convention is applied
+
+| Types        | Pattern          | 
+| ------------ |:----------------:| 
+| Class        | upper CamelCase  | 
+| Functions    | lower camelCase  | 
+| Variables    | snake_case       |  
