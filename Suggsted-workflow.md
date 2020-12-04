@@ -70,7 +70,7 @@ See https://help.github.com/articles/installing-git-large-file-storage/
 
 The following convention is applied
 
-| Types        | Pattern          | 
+| Type         | Pattern          | 
 | ------------ |:----------------:| 
 | Class        | upper CamelCase  | 
 | Functions    | lower camelCase  | 
