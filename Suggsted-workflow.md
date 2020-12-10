@@ -72,6 +72,6 @@ The following convention is applied
 
 | Type         | Pattern          | 
 | ------------ |:----------------:| 
-| Class        | upper CamelCase  | 
-| Functions    | lower camelCase  | 
+| Class        | UpperCamelCase   | 
+| Functions    | lowerCamelCase   | 
 | Variables    | snake_case       |  
