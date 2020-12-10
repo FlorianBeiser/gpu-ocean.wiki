@@ -44,11 +44,9 @@ This is the suggested work-flow, using private forks, short-lived branches, and 
 
     ```git push origin --delete <new_develpment_description>```
 
-To delete only the local branch use
-
-```
-    git branch -d <new_develpment_description>
-```
+    To delete only the local branch use
+    
+    ```git branch -d <new_develpment_description>```
 
 ## On editing Pull Requests (from others)
 https://help.github.com/articles/allowing-changes-to-a-pull-request-branch-created-from-a-fork/
@@ -61,5 +59,19 @@ This guide explains how to configure git to ignore all notebook output and execu
 
 https://gist.github.com/pbugnion/ea2797393033b54674af
 
+Alternatively, there is a script available in the repository which sets a filter such that animation outputs are removed from notebook when they get staged:
+-   Run the python script `gitFilterIpynbAnimationsInstall.py` in the root folder of this repository
+
 ## Large Files:
 See https://help.github.com/articles/installing-git-large-file-storage/
+
+
+## Design Patterns
+
+The following convention is applied
+
+| Type         | Pattern          | 
+| ------------ |:----------------:| 
+| Class        | upper CamelCase  | 
+| Functions    | lower camelCase  | 
+| Variables    | snake_case       |  
