@@ -1,4 +1,4 @@
-In order to connect the GPU nodes of MET: 
+For the researchers in the Havvarsel project, access could be granted to the GPU nodes of MET. Follow the subsequent instructions:
 
 ## Requirements 
 
