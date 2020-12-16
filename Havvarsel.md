@@ -27,7 +27,7 @@ $ wget https://developer.download.nvidia.com/compute/cuda/11.2.0/local_installer
 $ chmod +x cuda_11.2.0_460.27.04_linux.run
 $ ./cuda_11.2.0_460.27.04_linux.run
 ```
-In the installation menu only the CUDA toolkit should be selected (no CUDA drivers!) and installed to a folder with writing permission, e.g. `/home/<username>/cuda`. The respective location has to be added to PATH, e.g. in `.bashrc`:
+In the installation menu only the CUDA toolkit should be selected (*no CUDA drivers!*) and installed to a folder with writing permission, e.g. `/home/<username>/cuda`. The respective location has to be added to PATH, e.g. in `.bashrc`:
 ```
 export PATH=$PATH:/home/<username>/cuda/bin
 ```
