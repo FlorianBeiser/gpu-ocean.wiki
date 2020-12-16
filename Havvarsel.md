@@ -4,7 +4,7 @@ For the researchers in the Havvarsel project, access could be granted to the GPU
 
 - User account at MET
 - Google Authenticator App
-- [Pritunl Client](https://client.pritunl.com/#install)
+- [Pritunl Client](https://client.pritunl.com/#install) on local machine
 
 ## Connecting
 
@@ -18,3 +18,18 @@ and then to the GPU node using the LDAP password
 ```
 ssh <username>@gpu-0<number>.ppi.met.no
 ```
+
+## Setting up a run
+
+1. The CUDA drivers are already installed, but the CUDA toolkit needs to be installed for Linux x86_64 CentOS 7 using the runfile (local): 
+```
+wget https://developer.download.nvidia.com/compute/cuda/11.2.0/local_installers/cuda_11.2.0_460.27.04_linux.run
+chmod +x cuda_11.2.0_460.27.04_linux.run
+./cuda_11.2.0_460.27.04_linux.run
+```
+In the installation menu only the CUDA toolkit should be selected (no CUDA drivers!) and installed to a folder with writing permission, e.g. `/home/<username>/cuda`. The respective location has to be added to PATH, e.g. in `.bashrc`:
+```
+export PATH=$PATH:/home/<username>/cuda/bin
+```
+2. Follow the instructions in README
+3. Use `screen`
